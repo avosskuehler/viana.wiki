@@ -1,4 +1,3 @@
-Project Description
 The VianaNET project targets physics education. The software enables to analyze the motion of colored objects in life-video and video files.
 The data can be visualized in charts and exported for further analysis. It's developed in C#.Net.
 
